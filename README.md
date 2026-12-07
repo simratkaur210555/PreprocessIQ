@@ -166,7 +166,7 @@ Follow these instructions to set up and run PreprocessIQ on your local machine.
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/simratkaur210555/PreprocessIQ.git
 ```
 
 ### 2. Navigate to the Project Directory
